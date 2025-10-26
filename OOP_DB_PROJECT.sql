@@ -1,0 +1,283 @@
+CREATE DATABASE OOP_DB_PROJECT;
+
+
+
+CREATE TABLE CLASS (
+    CID INT PRIMARY KEY,
+    CName VARCHAR(100)
+);
+
+INSERT INTO CLASS
+VALUES
+(100, '9'),
+(200,'10'),
+(300,'11'),
+(400,'12');
+
+CREATE TABLE STUDENT_T (
+    St_ID INT PRIMARY KEY,
+    SName VARCHAR(100),
+    Email VARCHAR(100),
+    CID INT,
+    FOREIGN KEY (CID) REFERENCES CLASS(CID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE
+
+);
+
+
+INSERT INTO STUDENT_T
+VALUES
+(101,'Arslan','arslanjabbar194266@gmail.com',100),
+(201,'Rizwan','hafizmr7788@gmail.com',200),
+(301,'Faseeh','faseehallah2000@gmail.com',300),
+(401,'Rafay','chulbulpandey@gmail.com',400);
+
+
+
+
+CREATE TABLE SUBJECT_T (
+    SubID INT PRIMARY KEY,
+    SubName VARCHAR(100)
+);
+
+INSERT INTO SUBJECT_T
+VALUES
+(1001,'PHYSICS'),
+(1002,'PHYSICS'),
+(1003,'PHYSICS'),
+(1004,'PHYSICS'),
+(2001,'BIOLOGY'),
+(2002,'BIOLOGY'),
+(2003,'BIOLOGY'),
+(2004,'BIOLOGY'),
+(3002,'COMPUTER'),
+(3003,'COMPUTER'),
+(3004,'COMPUTER');
+Insert into SUBJECT_T
+values(3001,'COMPUTER');
+
+
+
+
+
+CREATE TABLE StdSub (
+    St_ID INT,
+    SubID INT,
+    PRIMARY KEY (St_ID, SubID),
+    FOREIGN KEY (St_ID) REFERENCES STUDENT_T(St_ID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE,
+    FOREIGN KEY (SubID) REFERENCES SUBJECT_T(SubID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE
+);
+INSERT INTO StdSub
+VALUES
+(101,1001),
+(201,2002),
+(301,3003),
+(401,1004);
+
+CREATE TABLE FACULTY (
+    EmpID INT PRIMARY KEY,
+    fName VARCHAR(100),
+    Email VARCHAR(100),
+    FType VARCHAR(50),
+    FPassword VARCHAR(100)
+);
+INSERT INTO FACULTY
+VALUES
+(1121,'Arslan','arslanjabbar194266@gmail.com','Administrative','0000'),
+(1122,'Faseeh','faseehallah2000@gmail.com','Teacher','1111'),  -- Change to 7777
+(1123,'Rizwan','hafizmr7788@gmail.com','Teacher','2222');
+
+
+
+CREATE TABLE FAC_SUB (
+    EmpID INT,
+    SubID INT,
+    PRIMARY KEY (EmpID, SubID),
+    FOREIGN KEY (EmpID) REFERENCES FACULTY(EmpID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE,
+    FOREIGN KEY (SubID) REFERENCES SUBJECT_T(SubID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE
+);
+INSERT INTO FAC_SUB
+VALUES
+(1122,2003),
+(1123,3004);
+Insert into FAC_SUB
+Values
+(1122,1001),
+(1122,1002),
+(1122,1003),
+(1122,1004),
+(1122,2001),
+(1122,2002),
+(1122,2004),
+(1123,3001),
+(1123,3002),
+(1123,3003);
+
+
+
+CREATE TABLE TEST (
+    Test_ID INT PRIMARY KEY,
+    tName VARCHAR(100),
+    Total_Marks INT,
+    Passing_Marks INT,
+    TDate VARCHAR(MAX)
+);
+INSERT INTO TEST
+VALUES
+(1111,'INDIVIDUAL',20,10,'02-03-2025'),
+(2222,'WEEKLY',50,25,'03-03-2025'),
+(3333,'MONTHLY',100,50,'04-03-2025');
+Insert Into TEST 
+Values(4444,'Test1',100,33,'04-03-2025'),
+	  (5555,'Test2',100,33,'04-03-2025');
+
+
+CREATE TABLE TEST_STD (
+    TestID INT,
+    St_ID INT,
+    PRIMARY KEY (TestID, St_ID),
+    FOREIGN KEY (TestID) REFERENCES TEST(Test_ID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE,
+    FOREIGN KEY (St_ID) REFERENCES STUDENT_T(St_ID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE
+);
+INSERT INTO TEST_STD
+VALUES
+(1111,101),
+(1111,401),
+(2222,201),
+(3333,301);
+
+
+
+CREATE TABLE RESULT (
+	Student_ID int,
+	Student_Name varchar(26),
+   Class int,
+   Section varchar(26),
+   Subject_Name varchar(26),
+   Test_Name varchar(26),
+   Passing_Marks int,
+   Gain_Marks int,
+   Percentage_ varchar(26),
+   Status_ Varchar(26) default 'Unproved', 
+);
+
+Select * From RESULT;
+
+
+
+
+
+CREATE TABLE ClassSec (
+    CID INT,
+    Sec VARCHAR(10),
+    PRIMARY KEY (CID, Sec),
+    FOREIGN KEY (CID) REFERENCES CLASS(CID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE
+);
+INSERT INTO ClassSec
+VALUES
+(100,'COMP'),
+(100,'BIO'),
+(200,'COMP'),
+(200,'BIO'),
+(300,'COMP'),
+(300,'BIO'),
+(400,'COMP'),
+(400,'BIO');
+
+CREATE TABLE ClassSub (
+    CID INT,
+    SubID INT,
+    Sec VARCHAR(10),
+    PRIMARY KEY (CID, SubID, Sec),
+    
+    FOREIGN KEY (CID, Sec) REFERENCES ClassSec(CID, Sec)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE,
+    
+    FOREIGN KEY (SubID) REFERENCES SUBJECT_T(SubID)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE
+);
+
+INSERT INTO ClassSub
+VALUES
+(100,1001,'COMP'),
+(100,1001,'BIO'),
+(100,2001,'BIO'),
+(100,3001,'COMP'),
+(200,1002,'COMP'),
+(200,1002,'BIO'),
+(200,2002,'BIO'),
+(200,3002,'COMP'),
+(300,1003,'COMP'),
+(300,1003,'BIO'),
+(300,2003,'BIO'),
+(300,3003,'COMP'),
+(400,1004,'COMP'),
+(400,1004,'BIO'),
+(400,2004,'BIO'),
+(400.,3004,'COMP');
+
+
+Create Table ClassTest
+(CID int,
+ TestID int,
+ Constraint Ct_PK Primary key(CID,TestID),
+    FOREIGN KEY (CID) REFERENCES CLASS(CID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE,
+    FOREIGN KEY (TestID) REFERENCES TEST(Test_ID)
+	ON UPDATE CASCADE
+	ON DELETE CASCADE
+);
+INSERT INTO ClassTest
+VALUES
+(100,1111),
+(100,2222),
+(100,3333),
+(200,1111),
+(200,2222),
+(200,3333),
+(300,1111),
+(300,2222),
+(300,3333),
+(400,1111),
+(400,2222),
+(400,3333);
+Insert Into ClassTest
+values(400,4444),
+	  (400,5555),
+	  (200,4444),
+	  (200,5555);
+
+
+
+Create Table Schedule
+(Class int,
+ Section varchar(28),
+ Test_Name varchar(28),
+ Subject_Name varchar(28),
+ Total_Marks int,
+ Passing_Marks int,
+ S_Date varchar(28));
+
+
+ select * From Schedule;
+
+
+

@@ -1,0 +1,325 @@
+C:\OOPs\Front End\Front End\bin\Debug\Front End.exe.config
+C:\OOPs\Front End\Front End\bin\Debug\Front End.exe
+C:\OOPs\Front End\Front End\bin\Debug\Front End.pdb
+C:\OOPs\Front End\Front End\obj\Debug\Front End.csprojAssemblyReference.cache
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.AApproval.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.ADashBoard.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.AResult.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.ASchedule.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.ASectionvise.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.AStudentvise.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.ATestvise.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.Home.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.LoginForm.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.SDashBoard.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.SResult.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.SSchedule.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TAddData.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TDashBoard.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TDataEntry.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TDelData.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TEditData.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TSchedule.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TUpdateData.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.Properties.Resources.resources
+C:\OOPs\Front End\Front End\obj\Debug\Front End.csproj.GenerateResource.cache
+C:\OOPs\Front End\Front End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+C:\OOPs\Front End\Front End\obj\Debug\Front End.exe
+C:\OOPs\Front End\Front End\obj\Debug\Front End.pdb
+C:\OOPs\Front End\Front End\obj\Debug\Front_End.PAL.ChangePassword.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\bin\Debug\Front End.exe.config
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\bin\Debug\Front End.exe
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\bin\Debug\Front End.pdb
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front End.csprojResolveAssemblyReference.cache
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.AApproval.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.ADashBoard.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.AResult.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.ASchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.ASectionvise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.AStudentvise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.ATestvise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.ChangePassword.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.Home.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.LoginForm.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.SDashBoard.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.SResult.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.SSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TAddData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TDashBoard.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TDataEntry.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TDelData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TEditData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TUpdateData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front_End.Properties.Resources.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front End.csproj.GenerateResource.Cache
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front End.exe
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front End\obj\Debug\Front End.pdb
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\bin\Debug\Front End.exe.config
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\bin\Debug\Front End.exe
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\bin\Debug\Front End.pdb
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front End.csprojResolveAssemblyReference.cache
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.AApproval.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.ADashBoard.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.AResult.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.ASchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.ASectionvise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.AStudentvise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.ATestvise.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.ChangePassword.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.Home.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.LoginForm.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.SDashBoard.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.SResult.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.SSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TAddData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TDashBoard.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TDataEntry.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TDelData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TEditData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TUpdateData.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front_End.Properties.Resources.resources
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front End.csproj.GenerateResource.Cache
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front End.exe
+C:\Users\User\OneDrive\Desktop\New folder\Examination_System\Front_End\obj\Debug\Front End.pdb
+E:\Front_End\Front_End\bin\Debug\Front End.exe.config
+E:\Front_End\Front_End\bin\Debug\Front End.exe
+E:\Front_End\Front_End\bin\Debug\Front End.pdb
+E:\Front_End\Front_End\obj\Debug\Front End.csprojAssemblyReference.cache
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.AApproval.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.ADashBoard.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.AResult.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.ASchedule.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.ASectionvise.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.AStudentvise.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.ATestvise.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.ChangePassword.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.Home.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.LoginForm.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.SDashBoard.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.SResult.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.SSchedule.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddData.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TDashBoard.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TDataEntry.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelData.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditData.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TSchedule.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateData.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+E:\Front_End\Front_End\obj\Debug\Front_End.Properties.Resources.resources
+E:\Front_End\Front_End\obj\Debug\Front End.csproj.GenerateResource.cache
+E:\Front_End\Front_End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+E:\Front_End\Front_End\obj\Debug\Front End.exe
+E:\Front_End\Front_End\obj\Debug\Front End.pdb
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\bin\Debug\Front End.exe.config
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\bin\Debug\Front End.exe
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\bin\Debug\Front End.pdb
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front End.csprojResolveAssemblyReference.cache
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.AApproval.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.ADashBoard.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.AResult.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.ASchedule.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.ASectionvise.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.AStudentvise.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.ATestvise.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.ChangePassword.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.Home.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.LoginForm.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.SDashBoard.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.SResult.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.SSchedule.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddData.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TDashBoard.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TDataEntry.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelData.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditData.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TSchedule.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateData.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front_End.Properties.Resources.resources
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front End.csproj.GenerateResource.Cache
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front End.exe
+C:\Users\TAj TEch\OneDrive\Desktop\Front_End\Front_End\obj\Debug\Front End.pdb
+D:\Front_End\Front_End\Front_End\bin\Debug\Front End.exe.config
+D:\Front_End\Front_End\Front_End\bin\Debug\Front End.exe
+D:\Front_End\Front_End\Front_End\bin\Debug\Front End.pdb
+D:\Front_End\Front_End\Front_End\obj\Debug\Front End.csprojAssemblyReference.cache
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.AApproval.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ADashBoard.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.AResult.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ASchedule.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ASectionvise.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.AStudentvise.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ATestvise.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ChangePassword.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.Home.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.LoginForm.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.SDashBoard.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.SResult.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.SSchedule.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddData.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDashBoard.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDataEntry.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelData.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditData.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TSchedule.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateData.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front_End.Properties.Resources.resources
+D:\Front_End\Front_End\Front_End\obj\Debug\Front End.csproj.GenerateResource.cache
+D:\Front_End\Front_End\Front_End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+D:\Front_End\Front_End\Front_End\obj\Debug\Front End.exe
+D:\Front_End\Front_End\Front_End\obj\Debug\Front End.pdb
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\bin\Debug\Front End.exe.config
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\bin\Debug\Front End.exe
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\bin\Debug\Front End.pdb
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.csprojAssemblyReference.cache
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.AApproval.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ADashBoard.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.AResult.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ASchedule.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ASectionvise.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.AStudentvise.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ATestvise.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ChangePassword.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.Home.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.LoginForm.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.Pclass.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.Postion.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.PSection.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.SDashBoard.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.SResult.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.SSchedule.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddData.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDashBoard.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDataEntry.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelData.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditData.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TSchedule.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateData.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.Properties.Resources.resources
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.csproj.GenerateResource.cache
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.exe
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.pdb
+E:\Programming Codes\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.Print.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\bin\Debug\Front End.exe.config
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\bin\Debug\Front End.exe
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\bin\Debug\Front End.pdb
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.csprojResolveAssemblyReference.cache
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.AApproval.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ADashBoard.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.AResult.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ASchedule.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ASectionvise.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.AStudentvise.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ATestvise.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.ChangePassword.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.Home.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.LoginForm.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.Pclass.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.Postion.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.Print.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.PSection.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.SDashBoard.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.SResult.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.SSchedule.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddData.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDashBoard.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDataEntry.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelData.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditData.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TSchedule.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateData.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front_End.Properties.Resources.resources
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.csproj.GenerateResource.Cache
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.exe
+C:\Users\TAj TEch\Downloads\Final Project 2nd_Sem\Final Project 2nd_Sem\Front_End\Front_End\obj\Debug\Front End.pdb
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\Front End.exe.config
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\Front End.exe
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\Front End.pdb
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\JWT.dll
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\Newtonsoft.Json.dll
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\Twilio.dll
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\Newtonsoft.Json.xml
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\bin\Debug\Twilio.xml
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front End.csprojAssemblyReference.cache
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.AApproval.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ADashBoard.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.AResult.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ASchedule.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ASectionvise.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.AStudentvise.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ASubjectVise.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ATestvise.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.ChangePassword.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.Home.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.LoginForm.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.Pclass.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.Postion.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.Print.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.PSection.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.SDashBoard.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.SResult.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.SSchedule.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddData.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TAddSchedule.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDashBoard.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDataEntry.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelData.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TDelSchedule.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditData.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TEditSchedule.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TSchedule.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateData.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.TUpdateSchedule.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.PAL.WhatsApp.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front_End.Properties.Resources.resources
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front End.csproj.GenerateResource.cache
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front End.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front End.csproj.CopyComplete
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front End.exe
+C:\Users\HP\OneDrive\Documents\Front_End\Front_End\Front_End\obj\Debug\Front End.pdb
